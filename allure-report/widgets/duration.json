@@ -1,0 +1,1 @@
+[{"uid":"e35ef628340f65da","name":"@smokeRegistration","time":{"start":1773574303347,"stop":1773574313795,"duration":10448},"status":"passed","severity":"normal"},{"uid":"f9dcdbd8b2888125","name":"@smoke@regressionlogin","time":{"start":1773574303341,"stop":1773574310640,"duration":7299},"status":"passed","severity":"normal"}]

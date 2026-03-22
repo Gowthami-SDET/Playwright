@@ -1,0 +1,22 @@
+{
+  "name": "project_js",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "smoke": "npx playwright test TC1.spec.js --grep @smoke --project=chrome",
+    "regression": "npx playwright test TC1.spec.js --grep @regression --project=chrome"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.58.2",
+    "@types/node": "^25.3.5",
+    "allure-playwright": "^3.6.0"
+  },
+  "dependencies": {
+    "xlsx": "^0.18.5"
+  }
+}
